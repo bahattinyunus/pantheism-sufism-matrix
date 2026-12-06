@@ -173,3 +173,7 @@ Bu ilmi çalışmaya katkıda bulunmak isterseniz:
 
 ## 📜 Lisans (License)
 Bu çalışma hayra vesile olması temennisiyle MIT Lisansı ile sunulmuştur.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
