@@ -2,9 +2,6 @@
 
 # pantheism-sufism-matrix
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![Status: Active](https://img.shields.io/badge/Status-Active-success.svg)](#) [![Focus: Ontology](https://img.shields.io/badge/Focus-Ontology%20%26%20Islam%20Philosophy-green.svg)](#) [![Paradigm: Spiritual-Analytical](https://img.shields.io/badge/Paradigm-Spiritual--Analytical-orange.svg)](#)
 
 ## 🔍 Genel Bakış (Overview)
